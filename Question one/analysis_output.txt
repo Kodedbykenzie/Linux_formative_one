@@ -1,0 +1,67 @@
+data_sync: Mach-O 64-bit executable arm64
+data_sync:
+Mach header
+      magic  cputype cpusubtype  caps    filetype ncmds sizeofcmds      flags
+ 0xfeedfacf 16777228          0  0x00           2    17       1056 0x00200085
+                 U ___chkstk_darwin
+                 U ___error
+                 U ___snprintf_chk
+                 U ___stack_chk_fail
+                 U ___stack_chk_guard
+                 U ___stderrp
+                 U ___strncpy_chk
+0000000100000000 T __mh_execute_header
+                 U _closedir
+00000001000006e8 T _copy_file
+                 U _fclose
+                 U _fopen
+                 U _fprintf
+                 U _fread
+                 U _fscanf
+                 U _fwrite
+                 U _getopt
+                 U _localtime
+0000000100000460 T _log_message
+0000000100000b74 T _main
+                 U _mkdir
+0000000100000668 T _needs_sync
+                 U _opendir
+                 U _optarg
+                 U _printf
+000000010000057c T _read_config
+                 U _readdir
+                 U _sleep
+                 U _stat
+                 U _strcmp
+                 U _strerror
+                 U _strftime
+000000010000081c T _sync_directory
+                 U _time
+0000000100000b04 T _usage
+/var/log/data_sync.log
+[ERROR] Cannot open log file: %s
+%Y-%m-%d %H:%M:%S
+[%s] [%s] %s
+/etc/data_sync.conf
+[WARN] Config file not found, using defaults.
+/home/user/documents
+/backup/documents
+source=%s
+destination=%s
+Cannot open source directory: %s
+ERROR
+%s/%s
+Synced: %s -> %s
+INFO
+Failed to sync: %s
+Usage: %s [options]
+  -s <src>   Source directory to sync
+  -d <dst>   Destination directory
+  -i         Run in daemon/interval mode (every %d seconds)
+  -h         Show this help message
+s:d:ih
+[data_sync] Starting sync: %s -> %s
+data_sync started
+[data_sync] Running in interval mode every %d seconds.
+data_sync completed
+[data_sync] Sync complete.
